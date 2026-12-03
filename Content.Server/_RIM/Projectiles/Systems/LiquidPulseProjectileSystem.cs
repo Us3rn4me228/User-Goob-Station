@@ -2,7 +2,7 @@ using Content.Shared._RIM.Projectiles.Components;
 using Content.Shared.Body.Components; // Если BloodstreamComponent переехал в Server, используй Content.Server.Body.Components
 using Content.Shared.Chemistry.Components.SolutionManager;
 using Content.Shared.Chemistry.EntitySystems;
-using Content.Goobstation.Maths.FixedPoint;
+using Content.Shared.FixedPoint;
 using Content.Shared.Projectiles;
 using Robust.Shared.GameObjects;
 
